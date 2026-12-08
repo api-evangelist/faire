@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Faire is a wholesale marketplace connecting independent retailers with brands. The Faire External API v2 supports both sides of the marketplace: brand-side endpoints for products, orders, inventory, and shipments, and retailer-side endpoints for browsing and ordering.
+Faire is a wholesale marketplace that connects independent retailers with brands, providing a technology platform that streamlines product discovery, ordering, and inventory management. Founded in 2017, Faire powers hundreds of thousands of retailers and over 100,000 brands across more than 70,000 cities, facilitating millions of product sales each year. The company’s mission is to level the playing field for small businesses by offering tools that increase buying power, simplify workflows, and support local community growth. The External API v2 supports both brand‑side and retailer‑side operations, enabling management of products, orders, inventory, shipments, and returns, as well as browsing and purchasing for retailers.
 
-**Areas:** Marketplace · Wholesale · Retail · E-Commerce
+**Areas:** Marketplace · Wholesale · Retail · E-Commerce · B2B
 
 ## Faire on APIs.io
 
@@ -111,23 +111,26 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.faire.com/)
+- [Support](https://www.faire.com/support)
 - [Blog](https://www.faire.com/news)
+- [Terms of service](https://www.faire.com/tos)
+- [Privacy policy](https://www.faire.com/privacy)
 - [GitHub](https://github.com/Faire)
 
 ## API Evangelist rating
 
-**Kin Score 8.8** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 0.6** — human-only
+**Agent readiness 15.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -135,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -146,10 +149,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
