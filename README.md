@@ -72,14 +72,38 @@ Faire is a wholesale marketplace that connects independent retailers with brands
 
 Everything profiled for Faire is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/faire/](https://apis.io/providers/faire/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
-- [Faire External API v2 (Brand)](https://apis.io/apis/faire/external-api-v2-brand/) — REST API for Faire brands to manage products, inventory, orders, shipments, and returns.
 - [Faire External API v2 (Retailer)](https://apis.io/apis/faire/external-api-v2-retailer/) — REST API endpoints for retailers to browse products, place orders, and manage their account on Faire.
+- [Faire External Api Oauth2 API](https://apis.io/apis/faire/faire-external-api-oauth2-api/) — The External Api Oauth2 API from Faire — 2 operation(s) for external api oauth2.
+- [Faire Products API](https://apis.io/apis/faire/faire-products-api/) — The Products API from Faire — 3 operation(s) for products.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetProductsProductidCustomTagsResponse](https://apis.io/schemas/faire/faire-get-products-productid-custom-tags-response/)
+- [PostApiExternalApiOauth2RevokeRequest](https://apis.io/schemas/faire/faire-post-api-external-api-oauth2-revoke-request/)
+- [PostApiExternalApiOauth2TokenRequest](https://apis.io/schemas/faire/faire-post-api-external-api-oauth2-token-request/)
+- [PostApiExternalApiOauth2TokenResponse](https://apis.io/schemas/faire/faire-post-api-external-api-oauth2-token-response/)
+- [PutProductsProductidCustomTagsRequest](https://apis.io/schemas/faire/faire-put-products-productid-custom-tags-request/)
+- [PutProductsProductidGeoRestrictionsRequest](https://apis.io/schemas/faire/faire-put-products-productid-geo-restrictions-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Faire Context](https://apis.io/jsonld/faire/faire-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Faire API Rules](https://apis.io/rules/faire/faire-rules/)
 
 #### Security (2)
 
